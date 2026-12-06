@@ -1,0 +1,48 @@
+content:
+  - name: profile
+    label: 学术主页
+    type: file
+    path: data/profile.json
+    format: json
+    fields:
+      - { name: name, label: 姓名, type: string }
+      - { name: latin, label: 英文署名, type: string }
+      - { name: role, label: 身份, type: string }
+      - { name: institute, label: 单位, type: string }
+      - { name: intro, label: 首页简介, type: text }
+      - name: research
+        label: 研究专题
+        type: object
+        list: true
+        fields:
+          - { name: title, label: 题目, type: string }
+          - { name: area, label: 方向, type: string }
+          - { name: body, label: 介绍, type: text }
+          - { name: detail, label: 方法与思考, type: text }
+      - name: papers
+        label: 论文与稿件
+        type: object
+        list: true
+        fields:
+          - { name: title, label: 题名, type: string }
+          - { name: status, label: 发表或投稿状态, type: string }
+          - { name: role, label: 作者顺序, type: string }
+          - { name: by, label: 完整作者, type: string }
+          - { name: venue, label: 期刊卷期页码, type: string }
+          - { name: body, label: 研究简介, type: text }
+          - { name: url, label: 论文链接, type: string }
+      - name: projects
+        label: 科研项目
+        type: object
+        list: true
+        fields:
+          - { name: title, label: 项目全称, type: string }
+          - { name: group, label: 项目方向, type: string }
+          - { name: note, label: 项目说明, type: text }
+      - name: experience
+        label: 学习与服务
+        type: object
+        list: true
+        fields:
+          - { name: title, label: 经历名称, type: string }
+          - { name: body, label: 详情, type: text }
