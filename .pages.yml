@@ -20,7 +20,7 @@ content:
           - { name: body, label: 介绍, type: text }
           - { name: detail, label: 方法与思考, type: text }
       - name: papers
-        label: 论文与稿件
+        label: 论文发表情况
         type: object
         list: true
         fields:
